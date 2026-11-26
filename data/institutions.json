@@ -1,0 +1,70 @@
+[
+  {
+    "id": "u-east",
+    "name": "东川大学",
+    "aliases": [
+      "East River University",
+      "ERU"
+    ],
+    "kind": "legal",
+    "valid_from": "2000-01-01",
+    "valid_to": null
+  },
+  {
+    "id": "h-main",
+    "name": "东川大学附属医院",
+    "aliases": [
+      "East River University Hospital"
+    ],
+    "kind": "legal",
+    "parent": "u-east",
+    "valid_from": "2000-01-01",
+    "valid_to": null
+  },
+  {
+    "id": "h-north",
+    "name": "东川大学附属医院北院区",
+    "aliases": [
+      "North Campus, ERU Hospital"
+    ],
+    "kind": "campus",
+    "parent": "h-main",
+    "valid_from": "2020-01-01",
+    "valid_to": null
+  },
+  {
+    "id": "h-south",
+    "name": "东川大学附属医院南院区",
+    "aliases": [
+      "South Campus, ERU Hospital"
+    ],
+    "kind": "campus",
+    "parent": "h-main",
+    "valid_from": "2022-01-01",
+    "valid_to": null
+  },
+  {
+    "id": "h-other",
+    "name": "西河东川医院",
+    "aliases": [
+      "East River Hospital"
+    ],
+    "kind": "legal",
+    "valid_from": "2001-01-01",
+    "valid_to": null
+  },
+  {
+    "id": "j-center",
+    "name": "东川联合中心",
+    "aliases": [
+      "Joint River Center"
+    ],
+    "kind": "joint",
+    "hosts": [
+      "h-main",
+      "h-other"
+    ],
+    "valid_from": "2021-01-01",
+    "valid_to": null
+  }
+]

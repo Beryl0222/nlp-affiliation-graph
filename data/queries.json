@@ -1,0 +1,18 @@
+[
+  {
+    "id": "legal",
+    "scope": "legal",
+    "targets": [
+      "h-main",
+      "h-other"
+    ]
+  },
+  {
+    "id": "campuses",
+    "scope": "campus",
+    "targets": [
+      "h-north",
+      "h-south"
+    ]
+  }
+]

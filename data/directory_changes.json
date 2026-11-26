@@ -1,0 +1,21 @@
+[
+  {
+    "id": "rename-north",
+    "institution": "h-north",
+    "effective": "2025-01-01",
+    "name": "东川大学医学院第一院区",
+    "aliases": [
+      "First Campus, ERU"
+    ]
+  },
+  {
+    "id": "candidate-split",
+    "paper_id": "paper-b",
+    "mention": "Joint River Center",
+    "candidates": [
+      "h-main",
+      "h-other",
+      "j-center"
+    ]
+  }
+]

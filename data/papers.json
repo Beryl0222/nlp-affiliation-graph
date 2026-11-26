@@ -1,0 +1,46 @@
+[
+  {
+    "id": "paper-a",
+    "text": "林甲¹，陈乙²。¹东川大学附属医院北院区；²西河东川医院。通讯：林甲，现地址东川大学附属医院南院区。",
+    "year": 2021,
+    "authors": [
+      "林甲",
+      "陈乙"
+    ]
+  },
+  {
+    "id": "paper-b",
+    "text": "Lin Jia¹², Chen Yi². ¹ North Campus, ERU Hospital. ² Joint River Center. Present address: East River Hospital.",
+    "year": 2023,
+    "authors": [
+      "Lin Jia",
+      "Chen Yi"
+    ]
+  },
+  {
+    "id": "paper-c",
+    "text": "周丙，郑丁。东川大学附属医院，西河东川医院。感谢东川联合中心支持。",
+    "year": 2025,
+    "authors": [
+      "周丙",
+      "郑丁"
+    ]
+  },
+  {
+    "id": "paper-d",
+    "text": "张戊¹。¹ East River Hospital. Correspondence: East River University Hospital.",
+    "year": 2020,
+    "authors": [
+      "张戊"
+    ]
+  },
+  {
+    "id": "paper-e",
+    "text": "林甲¹，吴己²。¹东川大学附属医院南院区；²东川大学附属医院北院区。",
+    "year": 2024,
+    "authors": [
+      "林甲",
+      "吴己"
+    ]
+  }
+]
